@@ -1,15 +1,10 @@
 # Welcome to the Node.js wiki!
 
 
-Using VSC as a text editor, on your integrated terminal, you just need to execute **node** and the file name
+Node.js® is a JavaScript execution environment built with the Chrome V8 JavaScript engine. Node.js uses a non-blocking, event-oriented E/S  operation model, which makes it light and efficient. The package ecosystem of Node.js, npm, is the largest ecosystem of open source libraries in the world.
 
-## Installing Node.js
 
-To install **Node.js** on your computer run the following commands
-
-`curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
-
-`sudo apt-get install -y nodejs`
+Using VSC as a text editor, on your integrated terminal, you just need to execute **node** and the file name.
 
 
 
